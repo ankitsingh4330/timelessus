@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special message for you">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="bg-music" loop>
+        <source src="https://ia903204.us.archive.org/16/items/minuet-in-g-major-bach/Minuet_in_G_Major_-_Bach.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="background-animation" id="background-layer"></div>
+    <div class="glow-orb" style="top: 20%; left: 10%;"></div>
+    <div class="glow-orb" style="top: 70%; left: 80%; width: 300px; height: 300px; animation-delay: 2s;"></div>
+    <div class="glow-orb" style="top: -10%; left: 50%; width: 400px; height: 400px; animation-delay: 4s;"></div>
+
+    <div id="whispers-container"></div>
+
+    <div class="content-container">
+        <div id="start-screen" class="screen active">
+            <h1 class="sparkle-text">A special message for you...</h1>
+            <div class="button-wrapper">
+                <button id="start-btn" class="glow-btn">Tap to Open <span style="font-family: Arial;">❤️</span></button>
+            </div>
+        </div>
+
+        <div id="message-screen" class="screen">
+            <div class="card">
+                <div class="card-inner">
+                    <p class="love-text" id="typewriter-text"></p>
+                    
+                    <div id="final-content" style="display:none;">
+                        <div id="final-heart-container"></div>
+                        
+                        <div class="polaroid-gallery">
+                            <div class="polaroid p1">
+                                <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&q=80" alt="Manya and you" crossorigin="anonymous">
+                                <div class="caption">Us ❤️</div>
+                            </div>
+                            <div class="polaroid p2">
+                                <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?w=400&q=80" alt="Rose" crossorigin="anonymous">
+                                <div class="caption">Forever</div>
+                            </div>
+                            <div class="polaroid p3">
+                                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&q=80" alt="Hearts" crossorigin="anonymous">
+                                <div class="caption">Always</div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Floating Envelope Section -->
+                        <div class="envelope-wrapper" id="envelope-wrapper">
+                            <p class="click-instruction">Tap the envelope to open... 💌</p>
+                            <div class="envelope-container" id="envelope-element">
+                                <div class="env-back"></div>
+                                <div class="letter">
+                                    <h3>Reasons I Love You</h3>
+                                    <ul class="reasons-list">
+                                        <li>How you make me feel so close to you, even when we're miles apart</li>
+                                        <li>The way your voice on the phone can instantly make my entire day better</li>
+                                        <li>Because every second of waiting is absolutely worth it for you</li>
+                                    </ul>
+                                </div>
+                                <div class="env-flap"></div>
+                                <div class="env-front-left"></div>
+                                <div class="env-front-right"></div>
+                                <div class="env-front-bottom"></div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
